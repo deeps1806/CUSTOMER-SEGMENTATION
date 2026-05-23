@@ -1,0 +1,501 @@
+customer_id,name,age,gender,annual_income,total_spend,purchase_frequency,last_purchase_days,category_preference,city,segment,satisfaction_score
+C0134,William Robinson,50,M,59000,3549,10,9,Electronics,Mumbai,Loyal Regulars,4.8
+C0444,Sarah Robinson,23,F,37000,769,2,24,Books,Delhi,New Customers,4.5
+C0355,Rohit Joshi,49,M,53000,1407,3,227,Clothing,London,At Risk,3.5
+C0014,Tiffany Verma,51,F,93000,9889,18,17,Luxury,Los Angeles,High Value,3.8
+C0345,Steven Taylor,45,M,41000,1281,3,185,Home,Phoenix,At Risk,2.6
+C0039,Michael Thomas,60,M,111000,9371,10,26,Luxury,Mumbai,High Value,3.7
+C0177,Courtney Thomas,41,F,49000,2013,10,9,Electronics,San Antonio,Loyal Regulars,4.2
+C0259,Kavitha White,59,F,45000,1692,4,363,Clothing,Birmingham,At Risk,4.8
+C0299,Brittany Anderson,42,F,50000,1598,2,232,Grocery,San Antonio,At Risk,3.3
+C0488,Lakshmi Taylor,27,F,39000,746,1,56,Clothing,New York,New Customers,4.5
+C0311,Steven Wilson,60,M,56000,1920,1,261,Grocery,Chicago,At Risk,4.4
+C0190,Jessica Menon,32,F,51000,3113,10,26,Clothing,Glasgow,Loyal Regulars,4.9
+C0297,William Thomas,51,M,47000,1898,2,331,Grocery,Delhi,At Risk,2.5
+C0226,Courtney Davis,50,F,71000,3172,7,24,Electronics,San Diego,Loyal Regulars,3.8
+C0175,Naveen Moore,44,M,59000,1997,8,13,Grocery,Chennai,Loyal Regulars,4.7
+C0293,Daniel White,67,M,36000,677,1,161,Grocery,Chicago,At Risk,4.0
+C0181,Ananya Sharma,30,F,47000,4127,9,18,Clothing,London,Loyal Regulars,4.1
+C0228,William Smith,36,M,58000,2852,6,33,Electronics,Leeds,Loyal Regulars,3.6
+C0144,Jason Verma,29,M,60000,4398,12,33,Clothing,Pune,Loyal Regulars,4.3
+C0004,Nicole Williams,39,F,107000,10514,9,3,Travel,Los Angeles,High Value,3.6
+C0003,Steven Thomas,42,M,137000,14654,12,26,Electronics,Pune,High Value,4.6
+C0117,Michael Gupta,47,M,45000,2635,7,13,Clothing,Pune,Loyal Regulars,3.9
+C0368,Melissa Garcia,49,F,57000,848,2,240,Grocery,Leeds,At Risk,3.7
+C0370,Jennifer Johnson,58,F,39000,1449,1,330,Grocery,Dallas,At Risk,4.7
+C0076,Chelsea Miller,40,F,86000,9136,15,4,Electronics,Delhi,High Value,4.1
+C0416,Michael Harris,22,M,26000,257,2,39,Clothing,London,New Customers,4.7
+C0438,Karthik Sharma,34,M,45000,131,3,38,Electronics,Kolkata,New Customers,4.7
+C0059,Rekha Harris,40,F,86000,9262,14,11,Electronics,New York,High Value,4.2
+C0495,Amber Robinson,26,F,42000,555,1,45,Books,San Jose,New Customers,3.8
+C0466,Sanjay Nair,26,M,49000,509,2,43,Electronics,Kolkata,New Customers,4.1
+C0202,Rekha Iyer,47,F,60000,2493,5,38,Grocery,Mumbai,Loyal Regulars,4.5
+C0361,Rohit Krishnan,61,M,36000,1051,4,352,Grocery,Glasgow,At Risk,4.7
+C0207,Rekha Garcia,42,F,62000,2289,6,26,Grocery,London,Loyal Regulars,4.6
+C0072,Saranya Menon,58,F,104000,10169,9,24,Luxury,Birmingham,High Value,4.9
+C0302,Rajesh Kumar,62,M,34000,1936,1,173,Home,San Antonio,At Risk,4.9
+C0119,Deepak Thomas,44,M,52000,4554,6,35,Electronics,San Antonio,Loyal Regulars,4.7
+C0219,Rachel Taylor,30,F,79000,2044,10,12,Grocery,Chicago,Loyal Regulars,5.0
+C0108,Pranav Joshi,45,M,68000,3674,9,15,Electronics,Philadelphia,Loyal Regulars,4.9
+C0258,Daniel Thompson,44,M,50000,1120,2,219,Clothing,Houston,At Risk,2.9
+C0281,Manoj Davis,66,M,37000,1884,4,340,Grocery,Jaipur,At Risk,3.9
+C0402,Akash Rao,24,M,28000,502,1,30,Clothing,Bangalore,New Customers,4.6
+C0391,Swathi Taylor,29,F,44000,129,3,57,Books,Hyderabad,New Customers,5.0
+C0329,Divya Wilson,70,F,48000,1654,2,186,Home,Pune,At Risk,3.9
+C0209,Tiffany Davis,30,F,70000,4241,6,16,Grocery,Ahmedabad,Loyal Regulars,4.2
+C0492,Sanjay Anderson,21,M,28000,165,2,36,Clothing,Chicago,New Customers,3.5
+C0277,Meena Smith,49,F,57000,566,4,224,Home,Delhi,At Risk,4.7
+C0126,Asha Thomas,39,F,72000,4453,5,23,Clothing,Bangalore,Loyal Regulars,4.0
+C0312,Meena Pillai,56,F,37000,1359,4,120,Grocery,Delhi,At Risk,4.3
+C0292,Eric Kumar,59,M,50000,836,4,269,Clothing,Leeds,At Risk,3.0
+C0220,Rohit Kumar,28,M,64000,3396,11,39,Electronics,Ahmedabad,Loyal Regulars,4.7
+C0479,Eric Harris,28,M,47000,108,1,44,Clothing,Bangalore,New Customers,4.1
+C0280,Tiffany Iyer,44,F,60000,1342,1,231,Clothing,Hyderabad,At Risk,2.8
+C0490,Lauren Williams,32,F,49000,471,3,38,Books,Houston,New Customers,4.9
+C0218,Ananya Brown,41,F,56000,4649,7,31,Electronics,Chicago,Loyal Regulars,5.0
+C0122,Deepak Williams,47,M,80000,4416,10,29,Clothing,Phoenix,Loyal Regulars,4.3
+C0101,Nisha Smith,44,F,71000,3818,7,15,Grocery,Chicago,Loyal Regulars,3.6
+C0048,Ravi Brown,51,M,122000,6530,20,8,Luxury,Kolkata,High Value,4.0
+C0221,Melissa Gupta,36,F,57000,4469,6,7,Clothing,Glasgow,Loyal Regulars,4.1
+C0484,Eric Robinson,28,M,50000,598,2,17,Books,Mumbai,New Customers,4.8
+C0013,Rajesh Robinson,59,M,114000,10573,9,10,Travel,Chennai,High Value,3.7
+C0265,Stephanie Reddy,49,F,31000,1955,1,101,Home,Manchester,At Risk,4.1
+C0310,Paul Moore,58,M,45000,900,2,167,Grocery,Chennai,At Risk,4.8
+C0452,Rohit Taylor,30,M,29000,211,1,13,Books,San Antonio,New Customers,4.8
+C0393,Michael Martinez,34,M,47000,733,1,28,Books,Philadelphia,New Customers,4.6
+C0445,Rachel Krishnan,34,F,37000,461,2,32,Electronics,Chennai,New Customers,4.8
+C0477,Crystal Verma,34,F,33000,507,1,49,Books,San Antonio,New Customers,3.7
+C0500,Rachel Krishnan,26,F,27000,532,3,16,Books,San Jose,New Customers,4.6
+C0426,Asha Robinson,18,F,45000,733,1,49,Books,Birmingham,New Customers,4.4
+C0085,Vivek Patel,59,M,102000,12708,16,21,Travel,Pune,High Value,4.9
+C0088,John Garcia,61,M,80000,13889,15,14,Electronics,Los Angeles,High Value,3.8
+C0254,Revathi Harris,31,F,53000,2747,5,30,Electronics,Chicago,Loyal Regulars,4.8
+C0290,Asha Jackson,62,F,34000,1478,1,207,Home,Bangalore,At Risk,2.7
+C0034,Michael Pillai,56,M,113000,13280,15,9,Electronics,Houston,High Value,3.6
+C0052,Chelsea Garcia,48,F,150000,12305,10,24,Travel,Glasgow,High Value,4.2
+C0417,Crystal Wilson,20,F,50000,425,3,15,Clothing,San Antonio,New Customers,4.3
+C0375,Rachel Kumar,41,F,47000,908,3,97,Home,San Antonio,At Risk,4.4
+C0089,Chelsea Singh,41,F,114000,13998,10,30,Travel,Birmingham,High Value,4.2
+C0061,Karthik Patel,59,M,83000,9051,11,27,Electronics,Ahmedabad,High Value,4.4
+C0248,Swathi Taylor,30,F,63000,4768,8,9,Grocery,Chicago,Loyal Regulars,3.9
+C0044,Priya Martinez,64,F,148000,8228,13,14,Electronics,New York,High Value,4.9
+C0313,Rohit Martinez,53,M,52000,1262,4,133,Clothing,Hyderabad,At Risk,2.7
+C0246,Ravi Garcia,39,M,48000,1900,11,19,Grocery,Glasgow,Loyal Regulars,4.0
+C0328,Rohit Taylor,51,M,59000,855,2,211,Clothing,Leeds,At Risk,3.3
+C0038,Megan Gupta,64,F,110000,7662,20,26,Electronics,Chennai,High Value,4.8
+C0404,Andrew Jackson,33,M,54000,620,1,45,Books,Hyderabad,New Customers,3.8
+C0340,Andrew Nair,50,M,49000,1756,4,105,Home,Pune,At Risk,4.9
+C0468,Brandon Rao,32,M,54000,513,3,1,Electronics,San Antonio,New Customers,3.8
+C0159,Kavitha Menon,43,F,79000,1567,8,14,Electronics,San Jose,Loyal Regulars,4.1
+C0074,Harish Krishnan,46,M,102000,9952,8,23,Luxury,Mumbai,High Value,3.7
+C0441,Jason Joshi,32,M,30000,283,3,37,Books,Hyderabad,New Customers,4.8
+C0383,Harish Menon,65,M,33000,1519,2,192,Home,Kolkata,At Risk,4.6
+C0493,Amit Johnson,22,M,27000,770,2,20,Clothing,Surat,New Customers,3.9
+C0208,Swathi Kumar,38,F,63000,3825,8,16,Clothing,Chicago,Loyal Regulars,4.8
+C0222,Nikhil Pillai,30,M,51000,3932,5,33,Clothing,Mumbai,Loyal Regulars,4.5
+C0262,Saranya Garcia,63,F,46000,1642,2,318,Home,Glasgow,At Risk,3.5
+C0436,Jessica Moore,22,F,46000,439,2,30,Electronics,Surat,New Customers,4.0
+C0090,Asha Sharma,55,F,110000,7594,12,18,Electronics,Delhi,High Value,4.3
+C0346,Sarah Krishnan,66,F,38000,1655,1,167,Clothing,Delhi,At Risk,4.2
+C0440,Rekha Harris,34,F,41000,192,2,24,Books,Ahmedabad,New Customers,3.5
+C0139,Nikhil Iyer,32,M,61000,2308,7,43,Grocery,London,Loyal Regulars,4.6
+C0215,Asha Pillai,50,F,76000,1872,12,8,Electronics,Houston,Loyal Regulars,3.7
+C0485,Meena Shah,19,F,31000,360,2,54,Books,Leeds,New Customers,3.6
+C0433,Pranav Thompson,28,M,36000,231,3,42,Clothing,San Jose,New Customers,3.7
+C0162,Amit Miller,32,M,47000,2943,10,16,Clothing,Birmingham,Loyal Regulars,4.2
+C0217,Ryan Reddy,29,M,72000,2911,6,39,Grocery,Delhi,Loyal Regulars,4.9
+C0150,Michael Joshi,47,M,69000,2131,7,16,Clothing,Pune,Loyal Regulars,4.7
+C0264,Robert Jones,50,M,44000,923,4,268,Home,Leeds,At Risk,2.7
+C0365,Jessica Davis,67,F,38000,1034,3,186,Grocery,Ahmedabad,At Risk,3.8
+C0363,Brittany Taylor,67,F,41000,1440,3,201,Home,San Antonio,At Risk,3.3
+C0100,Mark Shah,50,M,64000,1618,5,25,Grocery,Los Angeles,Loyal Regulars,3.9
+C0400,Jennifer White,21,F,28000,774,1,1,Electronics,London,New Customers,4.0
+C0379,Rohit Krishnan,63,M,34000,932,1,348,Grocery,Birmingham,At Risk,2.8
+C0168,Mark Wilson,42,M,47000,4477,10,44,Electronics,Mumbai,Loyal Regulars,3.9
+C0109,Nicole Menon,42,F,49000,2076,8,30,Clothing,Chicago,Loyal Regulars,4.0
+C0464,Sneha Verma,33,F,39000,110,1,55,Books,San Antonio,New Customers,4.9
+C0193,Nicole Garcia,44,F,79000,3506,9,35,Grocery,Manchester,Loyal Regulars,4.1
+C0030,Lauren Joshi,56,F,118000,12491,13,30,Electronics,San Jose,High Value,3.5
+C0481,Swathi Thompson,31,F,31000,529,3,49,Electronics,Chicago,New Customers,4.0
+C0396,Andrew Taylor,30,M,51000,340,1,30,Electronics,Phoenix,New Customers,4.7
+C0016,Emily Singh,42,F,90000,6403,19,16,Electronics,San Diego,High Value,5.0
+C0384,Megan Brown,45,F,31000,1622,4,196,Clothing,New York,At Risk,4.8
+C0344,Lakshmi Martin,67,F,33000,1131,4,331,Home,Jaipur,At Risk,4.7
+C0054,Stephanie Robinson,37,F,97000,7471,11,13,Luxury,Kolkata,High Value,3.7
+C0335,Saranya Iyer,69,F,45000,788,3,129,Grocery,New York,At Risk,3.4
+C0105,Divya Anderson,36,F,45000,3818,5,43,Clothing,Surat,Loyal Regulars,4.2
+C0113,William Harris,39,M,79000,3216,7,31,Clothing,Philadelphia,Loyal Regulars,3.6
+C0348,Emily Martin,49,F,32000,1308,1,347,Clothing,Dallas,At Risk,4.8
+C0411,Bhavana Robinson,19,F,36000,563,1,40,Books,Ahmedabad,New Customers,4.6
+C0454,Kevin Joshi,35,M,51000,101,3,42,Electronics,Los Angeles,New Customers,4.3
+C0332,Eric Moore,70,M,32000,1265,4,141,Home,Hyderabad,At Risk,3.3
+C0294,Brittany Davis,65,F,34000,1007,3,133,Grocery,San Jose,At Risk,3.9
+C0172,Emily Menon,28,F,56000,3544,11,40,Grocery,Jaipur,Loyal Regulars,3.9
+C0270,Melissa Harris,59,F,35000,1879,3,133,Clothing,Bangalore,At Risk,2.8
+C0271,Dinesh Menon,45,M,41000,1920,2,351,Home,Hyderabad,At Risk,3.5
+C0372,Pranav Miller,53,M,48000,1437,2,251,Clothing,Delhi,At Risk,3.0
+C0045,Asha Jones,51,F,119000,11691,13,13,Luxury,Hyderabad,High Value,3.9
+C0124,Amber Anderson,41,F,51000,2780,11,25,Clothing,Hyderabad,Loyal Regulars,3.9
+C0336,Ravi Miller,54,M,30000,1043,2,217,Clothing,Jaipur,At Risk,2.7
+C0405,William Davis,34,M,53000,493,2,39,Books,Jaipur,New Customers,4.6
+C0430,Joshua Anderson,35,M,42000,187,2,14,Books,Leeds,New Customers,4.6
+C0205,Joshua Krishnan,45,M,47000,2217,11,16,Grocery,Chicago,Loyal Regulars,5.0
+C0024,Meena Singh,55,F,149000,5241,9,30,Electronics,Philadelphia,High Value,3.7
+C0288,Suresh Anderson,60,M,39000,1986,2,309,Clothing,Bangalore,At Risk,2.7
+C0257,Asha Rao,58,F,47000,868,1,326,Clothing,Surat,At Risk,3.0
+C0412,Emily Garcia,27,F,47000,780,1,60,Electronics,Manchester,New Customers,4.1
+C0229,Suresh Williams,40,M,47000,1798,8,42,Clothing,Kolkata,Loyal Regulars,4.5
+C0486,Sarah Moore,29,F,42000,670,2,23,Clothing,Los Angeles,New Customers,4.1
+C0068,Nicole Sharma,50,F,121000,7979,15,7,Travel,New York,High Value,4.7
+C0314,Kavitha Singh,53,F,51000,767,2,239,Home,Chicago,At Risk,4.6
+C0155,Melissa Sharma,41,F,48000,3123,10,20,Electronics,Los Angeles,Loyal Regulars,5.0
+C0451,Ryan Verma,34,M,33000,271,3,44,Electronics,San Jose,New Customers,4.9
+C0245,Kavitha Jones,33,F,60000,3821,11,39,Electronics,Leeds,Loyal Regulars,4.1
+C0301,Nikhil Nair,69,M,43000,737,4,118,Home,Manchester,At Risk,4.2
+C0239,Divya Garcia,50,F,72000,4802,7,11,Grocery,Ahmedabad,Loyal Regulars,4.3
+C0040,Saranya Rao,61,F,138000,10728,12,27,Electronics,Manchester,High Value,3.8
+C0157,Kevin White,47,M,45000,1824,5,21,Grocery,San Diego,Loyal Regulars,4.8
+C0147,Michael Nair,46,M,54000,2932,9,30,Grocery,Delhi,Loyal Regulars,4.4
+C0380,William Johnson,64,M,47000,1776,1,114,Clothing,Chennai,At Risk,2.8
+C0131,Chelsea Jackson,43,F,73000,3196,9,18,Clothing,Houston,Loyal Regulars,3.7
+C0376,Rahul Kumar,60,M,53000,1009,2,266,Home,Chicago,At Risk,2.8
+C0071,Heather Martinez,46,F,134000,14017,13,12,Luxury,Surat,High Value,4.2
+C0006,Revathi Reddy,36,F,109000,9741,9,28,Electronics,Chicago,High Value,4.8
+C0425,Joshua Krishnan,26,M,38000,497,2,41,Electronics,Chennai,New Customers,4.1
+C0498,Ashley Martin,35,F,25000,603,2,20,Clothing,Surat,New Customers,4.6
+C0285,Rekha Thompson,65,F,40000,1897,1,113,Grocery,Phoenix,At Risk,4.1
+C0077,Manoj Gupta,60,M,118000,6395,11,4,Luxury,San Jose,High Value,4.6
+C0002,Ryan Jackson,36,M,83000,6535,11,8,Luxury,San Diego,High Value,4.4
+C0462,Sanjay Taylor,18,M,50000,193,1,31,Books,Delhi,New Customers,4.2
+C0448,Ryan Shah,31,M,25000,349,1,9,Books,Hyderabad,New Customers,4.4
+C0304,Akash Reddy,55,M,44000,1546,3,118,Home,Pune,At Risk,4.6
+C0371,Kevin Rao,56,M,33000,1894,4,361,Home,Hyderabad,At Risk,3.5
+C0389,Rajesh Anderson,30,M,55000,567,2,54,Electronics,Philadelphia,New Customers,4.5
+C0073,Pranav Pillai,58,M,141000,9530,19,19,Luxury,Bangalore,High Value,4.4
+C0009,James Singh,42,M,84000,10168,14,9,Electronics,Dallas,High Value,3.8
+C0305,Pooja Johnson,64,F,33000,1675,1,206,Clothing,Mumbai,At Risk,3.8
+C0388,Michael Wilson,32,M,55000,736,2,57,Books,New York,New Customers,3.6
+C0115,Vanessa Wilson,29,F,70000,2630,8,12,Electronics,Kolkata,Loyal Regulars,3.6
+C0116,Suresh Miller,35,M,53000,4723,8,9,Clothing,Kolkata,Loyal Regulars,3.8
+C0429,Nisha Jones,29,F,55000,111,3,56,Books,Mumbai,New Customers,3.7
+C0066,Nisha Jackson,40,F,146000,9425,17,26,Luxury,Phoenix,High Value,4.7
+C0303,Pooja Moore,44,F,53000,1050,1,105,Home,Jaipur,At Risk,4.5
+C0474,Swathi Rao,33,F,48000,304,1,48,Clothing,Kolkata,New Customers,4.8
+C0296,Rachel Menon,47,F,45000,1806,1,360,Grocery,New York,At Risk,5.0
+C0478,Heather Robinson,19,F,41000,455,2,56,Books,Phoenix,New Customers,4.7
+C0289,Aditya Martin,42,M,34000,1715,2,355,Clothing,Chennai,At Risk,3.6
+C0374,Joshua Shah,55,M,55000,680,2,312,Clothing,Houston,At Risk,3.6
+C0156,Rahul Davis,31,M,66000,4741,7,13,Grocery,Philadelphia,Loyal Regulars,3.9
+C0315,Stephanie White,48,F,37000,652,2,159,Clothing,Bangalore,At Risk,2.8
+C0237,Rekha Krishnan,30,F,54000,1537,8,37,Electronics,San Jose,Loyal Regulars,4.1
+C0111,Rohit Martin,28,M,80000,2843,8,9,Clothing,Birmingham,Loyal Regulars,4.7
+C0343,Lakshmi Brown,66,F,51000,1780,4,192,Grocery,Pune,At Risk,2.6
+C0106,Brandon Wilson,35,M,57000,4043,9,13,Clothing,London,Loyal Regulars,3.6
+C0399,Paul Miller,29,M,51000,155,1,55,Electronics,Glasgow,New Customers,4.0
+C0084,Chris Davis,54,M,112000,5423,9,8,Luxury,Dallas,High Value,4.8
+C0206,Swathi Brown,29,F,45000,2722,6,26,Electronics,London,Loyal Regulars,4.2
+C0360,Pooja Johnson,63,F,56000,1910,1,235,Grocery,Pune,At Risk,3.5
+C0091,Rajesh Harris,65,M,95000,7522,15,30,Luxury,Birmingham,High Value,3.9
+C0266,Nikhil Martinez,45,M,47000,827,3,308,Home,Chicago,At Risk,3.1
+C0154,Harish Nair,33,M,62000,3340,7,32,Grocery,Ahmedabad,Loyal Regulars,4.9
+C0235,Sarah Thompson,48,F,76000,3387,7,27,Grocery,San Diego,Loyal Regulars,3.7
+C0261,Tyler Patel,58,M,50000,1887,4,259,Home,Bangalore,At Risk,2.8
+C0230,Bhavana Miller,37,F,45000,2367,8,12,Clothing,Philadelphia,Loyal Regulars,5.0
+C0087,Megan Thompson,44,F,131000,14012,8,15,Electronics,New York,High Value,4.0
+C0392,Crystal Menon,31,F,39000,147,1,17,Books,Birmingham,New Customers,4.0
+C0103,Vanessa Shah,30,F,73000,2915,9,45,Electronics,Phoenix,Loyal Regulars,4.5
+C0318,Robert Anderson,56,M,31000,1886,3,223,Grocery,Chicago,At Risk,2.6
+C0358,Suresh Smith,41,M,44000,603,3,191,Home,Phoenix,At Risk,3.4
+C0434,Pranav Davis,33,M,39000,436,3,43,Electronics,Hyderabad,New Customers,4.5
+C0043,Stephanie Jackson,54,F,145000,6894,14,29,Luxury,Mumbai,High Value,3.8
+C0386,Akash Krishnan,32,M,34000,370,2,4,Clothing,Mumbai,New Customers,4.7
+C0110,Akash Robinson,31,M,74000,3009,9,42,Electronics,Los Angeles,Loyal Regulars,4.7
+C0171,Jennifer Moore,42,F,49000,3850,7,38,Electronics,London,Loyal Regulars,4.1
+C0180,Rekha Jones,47,F,79000,1882,7,42,Clothing,Manchester,Loyal Regulars,3.7
+C0118,Rahul Joshi,28,M,67000,4735,8,42,Electronics,Jaipur,Loyal Regulars,3.5
+C0173,Bhavana Brown,50,F,76000,2319,6,13,Grocery,Birmingham,Loyal Regulars,4.2
+C0322,Lauren Thompson,40,F,42000,1899,4,178,Home,Pune,At Risk,3.0
+C0148,Rachel Miller,32,F,78000,1882,11,37,Electronics,Surat,Loyal Regulars,3.5
+C0164,Amanda Garcia,40,F,79000,3439,9,7,Clothing,Los Angeles,Loyal Regulars,3.8
+C0197,Sneha Joshi,44,F,58000,3797,10,35,Clothing,Pune,Loyal Regulars,4.1
+C0028,Karthik Reddy,56,M,110000,11615,9,29,Luxury,San Jose,High Value,3.9
+C0224,Joshua Davis,46,M,65000,2470,9,14,Clothing,Houston,Loyal Regulars,4.3
+C0263,Robert Sharma,55,M,33000,1105,4,133,Grocery,Leeds,At Risk,4.6
+C0330,Ananya Nair,41,F,37000,1732,2,100,Clothing,New York,At Risk,3.7
+C0192,Nisha Garcia,32,F,65000,4011,10,15,Electronics,Leeds,Loyal Regulars,5.0
+C0143,Mark Rao,38,M,75000,3553,7,8,Electronics,New York,Loyal Regulars,3.7
+C0362,Kevin Joshi,60,M,35000,1731,1,204,Home,Surat,At Risk,4.0
+C0161,William Martin,29,M,69000,3029,9,6,Electronics,Los Angeles,Loyal Regulars,4.7
+C0496,Brittany Martinez,35,F,34000,455,2,35,Clothing,Phoenix,New Customers,4.7
+C0064,Karthik Smith,38,M,118000,14837,20,4,Luxury,Los Angeles,High Value,4.7
+C0169,John Moore,44,M,55000,1627,7,43,Clothing,Mumbai,Loyal Regulars,4.7
+C0309,Stephanie Nair,57,F,44000,516,3,192,Home,Surat,At Risk,3.9
+C0316,Mark Harris,50,M,43000,747,3,196,Home,Jaipur,At Risk,3.3
+C0409,Megan Robinson,27,F,53000,532,1,34,Clothing,Hyderabad,New Customers,3.5
+C0469,Andrew Reddy,34,M,34000,448,1,52,Books,San Diego,New Customers,4.9
+C0435,Stephanie Jackson,23,F,25000,420,1,51,Clothing,London,New Customers,4.6
+C0060,Jessica Thomas,43,F,90000,12705,8,24,Luxury,Los Angeles,High Value,3.6
+C0186,Stephanie Rao,33,F,76000,3608,12,36,Electronics,Delhi,Loyal Regulars,4.2
+C0324,Sneha Nair,48,F,42000,781,4,192,Clothing,San Antonio,At Risk,4.7
+C0025,Bhavana Anderson,63,F,87000,7697,14,1,Travel,Phoenix,High Value,3.9
+C0133,Bhavana Joshi,36,F,63000,2843,6,5,Electronics,Pune,Loyal Regulars,4.6
+C0056,Joshua Taylor,50,M,80000,10763,12,25,Travel,Houston,High Value,4.8
+C0242,Sneha Kumar,50,F,55000,1838,12,32,Clothing,Dallas,Loyal Regulars,4.7
+C0020,Michael Reddy,51,M,110000,9562,18,16,Electronics,Leeds,High Value,4.3
+C0456,Chris Joshi,26,M,40000,338,1,19,Books,Houston,New Customers,4.8
+C0214,Kavitha Menon,29,F,80000,3570,8,41,Clothing,New York,Loyal Regulars,3.7
+C0019,Divya Krishnan,53,F,108000,5117,9,23,Luxury,Delhi,High Value,3.6
+C0422,James Garcia,20,M,55000,198,1,50,Books,London,New Customers,4.3
+C0337,Arjun Singh,52,M,44000,2000,4,175,Home,Chicago,At Risk,3.7
+C0136,Asha Anderson,28,F,65000,2203,12,28,Grocery,Bangalore,Loyal Regulars,4.2
+C0334,Amanda Brown,44,F,35000,1992,1,290,Clothing,San Jose,At Risk,2.6
+C0158,Asha Brown,35,F,64000,1999,5,20,Electronics,San Jose,Loyal Regulars,4.5
+C0211,Akash Moore,50,M,60000,1754,6,34,Electronics,Manchester,Loyal Regulars,3.7
+C0015,Steven Martinez,64,M,80000,14813,13,16,Electronics,Los Angeles,High Value,3.7
+C0182,Brian Robinson,37,M,64000,3478,8,30,Electronics,Birmingham,Loyal Regulars,4.2
+C0204,Heather Martin,48,F,57000,4596,9,25,Electronics,Glasgow,Loyal Regulars,4.5
+C0189,Ananya Anderson,29,F,80000,2297,10,40,Electronics,San Antonio,Loyal Regulars,3.6
+C0213,Megan Martin,45,F,58000,4620,8,43,Grocery,San Antonio,Loyal Regulars,4.3
+C0387,Jennifer Davis,31,F,48000,218,1,55,Clothing,Hyderabad,New Customers,3.5
+C0032,Ashley Shah,49,F,149000,9956,17,26,Luxury,Manchester,High Value,4.3
+C0476,Priya Robinson,19,F,52000,593,2,40,Electronics,Dallas,New Customers,4.2
+C0041,John Miller,43,M,88000,9573,13,21,Luxury,San Diego,High Value,4.1
+C0475,Pranav Smith,29,M,29000,209,1,59,Clothing,Manchester,New Customers,4.5
+C0443,Eric Moore,30,M,40000,565,1,3,Books,Birmingham,New Customers,4.0
+C0424,Kavitha Gupta,18,F,39000,439,1,6,Clothing,Jaipur,New Customers,3.6
+C0439,Andrew Johnson,35,M,53000,652,2,42,Clothing,Ahmedabad,New Customers,4.0
+C0114,Jessica Patel,50,F,68000,2389,12,33,Grocery,Bangalore,Loyal Regulars,4.8
+C0499,Arjun Moore,24,M,38000,674,2,26,Clothing,Leeds,New Customers,3.7
+C0470,Chelsea Taylor,33,F,49000,349,2,50,Electronics,Dallas,New Customers,4.5
+C0132,Harish Thompson,44,M,64000,1686,8,30,Clothing,Kolkata,Loyal Regulars,3.6
+C0326,Rachel Williams,45,F,30000,1153,2,105,Home,Philadelphia,At Risk,2.6
+C0295,Divya Jones,46,F,46000,1742,2,290,Home,Ahmedabad,At Risk,4.1
+C0308,Naveen Krishnan,65,M,46000,594,4,125,Home,Glasgow,At Risk,4.7
+C0051,Eric Harris,36,M,111000,6988,15,5,Travel,San Diego,High Value,4.5
+C0338,Vanessa Taylor,43,F,56000,1481,2,173,Home,Mumbai,At Risk,2.7
+C0407,Stephanie Pillai,24,F,31000,739,3,19,Books,Manchester,New Customers,4.0
+C0347,Vanessa Thomas,64,F,48000,965,1,288,Clothing,San Diego,At Risk,3.5
+C0104,Revathi Taylor,43,F,51000,2471,11,41,Electronics,Birmingham,Loyal Regulars,4.4
+C0442,Melissa Patel,25,F,49000,599,1,5,Electronics,Mumbai,New Customers,4.1
+C0092,Megan Martin,50,F,111000,12483,16,5,Travel,San Jose,High Value,3.8
+C0067,Jessica Davis,62,F,111000,6419,12,29,Travel,Phoenix,High Value,3.9
+C0023,Pranav Rao,52,M,137000,7296,14,6,Travel,Delhi,High Value,4.2
+C0035,Ananya Kumar,45,F,96000,9291,10,24,Travel,Houston,High Value,4.3
+C0268,Aditya Williams,64,M,52000,628,1,364,Grocery,Kolkata,At Risk,3.4
+C0050,Crystal Anderson,42,F,98000,5090,20,28,Electronics,Ahmedabad,High Value,4.7
+C0483,Rachel Rao,22,F,50000,253,2,52,Clothing,Philadelphia,New Customers,3.8
+C0369,Swathi Miller,60,F,32000,955,3,204,Clothing,Houston,At Risk,4.7
+C0210,Akash Taylor,35,M,73000,4587,9,26,Electronics,Dallas,Loyal Regulars,4.4
+C0320,Pranav Anderson,51,M,51000,1790,1,222,Grocery,Delhi,At Risk,2.6
+C0465,Revathi Patel,34,F,41000,337,3,11,Books,Ahmedabad,New Customers,3.6
+C0449,Joshua Gupta,19,M,30000,364,1,34,Electronics,Dallas,New Customers,4.4
+C0283,Crystal Davis,58,F,30000,2000,1,324,Clothing,Los Angeles,At Risk,4.2
+C0255,Chelsea Miller,41,F,53000,2730,10,43,Clothing,New York,Loyal Regulars,3.8
+C0269,Asha Johnson,61,F,57000,1502,3,288,Clothing,Bangalore,At Risk,3.5
+C0494,Rekha Joshi,34,F,51000,274,1,3,Books,New York,New Customers,4.0
+C0199,Amanda Krishnan,37,F,63000,4387,8,36,Electronics,San Diego,Loyal Regulars,4.2
+C0276,Tiffany Menon,58,F,33000,1048,3,111,Clothing,Kolkata,At Risk,3.6
+C0033,Meena Joshi,43,F,94000,6753,19,18,Electronics,San Jose,High Value,3.9
+C0473,Nicole Reddy,35,F,54000,282,2,21,Electronics,Dallas,New Customers,3.8
+C0123,Meena Menon,48,F,80000,4452,8,32,Electronics,Houston,Loyal Regulars,4.8
+C0187,Tiffany Harris,35,F,58000,3889,10,8,Grocery,San Jose,Loyal Regulars,3.9
+C0472,Megan Wilson,34,F,42000,109,3,54,Electronics,Delhi,New Customers,3.9
+C0095,Stephanie Rao,57,F,110000,14368,14,8,Travel,Leeds,High Value,3.6
+C0195,Suresh Martin,33,M,78000,4076,11,14,Clothing,Dallas,Loyal Regulars,3.9
+C0260,Vanessa Patel,65,F,60000,1236,1,145,Grocery,Los Angeles,At Risk,4.1
+C0001,Rahul Williams,42,M,108000,7286,19,4,Luxury,San Diego,High Value,4.6
+C0233,David Davis,41,M,47000,3804,8,14,Grocery,Dallas,Loyal Regulars,3.9
+C0188,Ashley Robinson,28,F,51000,3265,7,21,Clothing,Chicago,Loyal Regulars,4.0
+C0390,Pooja Menon,22,F,47000,160,1,7,Electronics,Philadelphia,New Customers,4.9
+C0135,Divya Harris,30,F,65000,3858,11,41,Electronics,Houston,Loyal Regulars,4.6
+C0152,Revathi Moore,49,F,73000,3391,9,29,Clothing,Pune,Loyal Regulars,4.3
+C0231,Brandon Pillai,40,M,60000,3761,10,23,Electronics,London,Loyal Regulars,4.2
+C0364,Meena Kumar,56,F,51000,1266,3,242,Clothing,Delhi,At Risk,2.8
+C0272,Brittany Verma,55,F,50000,1600,2,175,Home,Pune,At Risk,3.2
+C0487,Joshua Robinson,23,M,49000,391,2,21,Books,Glasgow,New Customers,4.3
+C0083,Paul Jones,57,M,131000,9460,16,18,Travel,San Jose,High Value,4.2
+C0284,Steven Anderson,46,M,60000,1379,2,343,Home,Surat,At Risk,3.3
+C0307,Saranya Davis,47,F,43000,1975,3,228,Grocery,Bangalore,At Risk,3.9
+C0141,Chelsea Jones,36,F,48000,2941,6,24,Electronics,Mumbai,Loyal Regulars,4.2
+C0240,Tyler Martinez,36,M,67000,2594,11,10,Electronics,Phoenix,Loyal Regulars,4.9
+C0401,Courtney Moore,21,F,26000,268,2,9,Books,Houston,New Customers,4.6
+C0179,James Krishnan,39,M,78000,2663,6,21,Grocery,San Diego,Loyal Regulars,4.5
+C0431,Bhavana Thomas,34,F,29000,264,1,15,Books,Kolkata,New Customers,4.8
+C0467,Karthik Nair,35,M,34000,672,3,23,Electronics,Jaipur,New Customers,4.9
+C0291,James Moore,68,M,39000,780,4,158,Clothing,Hyderabad,At Risk,5.0
+C0098,Sarah Miller,47,F,70000,4161,6,26,Clothing,Chicago,Loyal Regulars,4.8
+C0251,Brandon Davis,40,M,45000,2695,11,29,Grocery,San Diego,Loyal Regulars,4.6
+C0278,Asha Smith,46,F,55000,1704,3,309,Grocery,Kolkata,At Risk,4.0
+C0151,Ananya Thomas,39,F,60000,3319,9,33,Grocery,Surat,Loyal Regulars,4.3
+C0287,Pooja Williams,42,F,50000,1238,3,132,Home,London,At Risk,4.2
+C0339,Divya Davis,48,F,60000,714,1,265,Grocery,Pune,At Risk,4.7
+C0249,William Davis,39,M,51000,1874,5,24,Electronics,Jaipur,Loyal Regulars,4.0
+C0021,Emily Martin,60,F,132000,8119,9,4,Luxury,Houston,High Value,4.1
+C0427,Robert Garcia,21,M,34000,408,3,6,Electronics,Phoenix,New Customers,4.6
+C0069,Jessica Kumar,51,F,104000,6402,11,24,Travel,Glasgow,High Value,4.2
+C0184,Melissa Anderson,32,F,68000,3609,6,25,Grocery,Jaipur,Loyal Regulars,4.2
+C0194,Daniel Jones,50,M,46000,3944,12,21,Clothing,Glasgow,Loyal Regulars,4.7
+C0011,Brittany Anderson,46,F,108000,7266,16,16,Electronics,Bangalore,High Value,4.6
+C0428,Lauren Sharma,33,F,30000,646,1,9,Books,San Diego,New Customers,4.1
+C0461,Pooja Iyer,24,F,41000,510,2,52,Books,Manchester,New Customers,4.4
+C0178,Rekha Verma,32,F,72000,3559,5,12,Clothing,Pune,Loyal Regulars,3.7
+C0350,Revathi Gupta,66,F,49000,1028,3,124,Grocery,Chicago,At Risk,3.5
+C0286,Rajesh Shah,54,M,44000,501,4,193,Clothing,London,At Risk,4.8
+C0163,Swathi Joshi,30,F,74000,1651,9,17,Grocery,Mumbai,Loyal Regulars,4.7
+C0458,Megan Moore,21,F,29000,536,3,38,Electronics,San Diego,New Customers,3.9
+C0250,Deepak Nair,33,M,72000,3338,11,11,Grocery,San Diego,Loyal Regulars,3.6
+C0463,Saranya Moore,20,F,44000,138,3,25,Electronics,San Antonio,New Customers,4.4
+C0055,Daniel Thomas,45,M,149000,12633,14,2,Electronics,Chicago,High Value,4.7
+C0275,Harish Patel,48,M,37000,1601,3,176,Home,Glasgow,At Risk,3.9
+C0079,Aditya Pillai,43,M,90000,7573,11,6,Luxury,Chennai,High Value,3.6
+C0331,Deepak Miller,62,M,35000,1162,1,101,Grocery,Hyderabad,At Risk,4.0
+C0183,Sanjay White,41,M,75000,3402,8,26,Clothing,Birmingham,Loyal Regulars,3.7
+C0421,Divya Martinez,29,F,41000,620,2,32,Clothing,London,New Customers,3.9
+C0031,Karthik Robinson,41,M,144000,9345,10,30,Travel,Ahmedabad,High Value,4.8
+C0321,Mark Joshi,42,M,58000,1179,1,111,Home,Dallas,At Risk,2.6
+C0174,Lakshmi Davis,49,F,67000,4406,6,40,Clothing,Surat,Loyal Regulars,3.9
+C0480,Jennifer Johnson,23,F,42000,369,1,18,Electronics,New York,New Customers,4.9
+C0352,Amit Iyer,65,M,39000,1596,3,300,Home,Philadelphia,At Risk,3.5
+C0457,Revathi Kumar,18,F,43000,635,1,34,Clothing,Kolkata,New Customers,4.1
+C0447,Asha Krishnan,31,F,50000,438,3,8,Electronics,Philadelphia,New Customers,4.5
+C0081,Rohit Johnson,60,M,105000,11965,9,18,Electronics,Jaipur,High Value,4.5
+C0420,Tyler Smith,19,M,46000,428,2,59,Clothing,San Diego,New Customers,4.1
+C0046,Daniel Taylor,56,M,102000,14324,12,13,Luxury,Surat,High Value,4.8
+C0446,Mark Shah,25,M,27000,626,3,18,Clothing,Pune,New Customers,3.7
+C0080,Chelsea Martin,44,F,84000,8792,12,23,Travel,Phoenix,High Value,4.6
+C0306,Nikhil Patel,55,M,41000,1284,2,181,Grocery,Birmingham,At Risk,3.9
+C0353,Ananya Verma,48,F,42000,794,4,109,Home,New York,At Risk,4.7
+C0244,Vanessa Patel,33,F,65000,1564,8,42,Grocery,Birmingham,Loyal Regulars,4.6
+C0354,Suresh Martin,69,M,38000,1262,1,262,Home,Philadelphia,At Risk,3.3
+C0298,Akash Pillai,41,M,59000,623,4,349,Home,San Antonio,At Risk,4.1
+C0397,Brian White,28,M,28000,609,3,42,Clothing,Houston,New Customers,3.7
+C0459,Jennifer Williams,30,F,49000,308,2,36,Books,Los Angeles,New Customers,4.2
+C0125,Kavitha Nair,30,F,50000,3268,6,28,Grocery,Dallas,Loyal Regulars,4.3
+C0203,Daniel Miller,50,M,75000,1911,7,5,Clothing,Pune,Loyal Regulars,5.0
+C0062,Kevin Menon,53,M,107000,12619,19,9,Travel,San Jose,High Value,3.8
+C0300,Manoj Robinson,50,M,42000,1701,1,248,Clothing,Ahmedabad,At Risk,3.6
+C0142,Ashley Reddy,48,F,50000,4019,11,34,Clothing,Leeds,Loyal Regulars,4.3
+C0086,Crystal Nair,50,F,124000,11690,13,11,Luxury,Pune,High Value,3.7
+C0455,Eric Jackson,25,M,55000,593,2,23,Books,Glasgow,New Customers,4.7
+C0167,Stephanie Iyer,30,F,65000,4207,9,24,Electronics,Houston,Loyal Regulars,4.4
+C0223,Vikram Anderson,42,M,59000,3710,8,8,Grocery,Surat,Loyal Regulars,4.3
+C0325,Steven Sharma,52,M,55000,1960,3,335,Clothing,Los Angeles,At Risk,4.5
+C0121,Lauren Jackson,49,F,51000,3508,12,9,Grocery,Hyderabad,Loyal Regulars,4.0
+C0058,Paul Joshi,54,M,148000,5441,14,19,Luxury,Delhi,High Value,4.5
+C0453,Nisha Iyer,23,F,40000,729,3,3,Books,Bangalore,New Customers,4.3
+C0342,Ashley Jones,47,F,33000,601,4,341,Grocery,Chennai,At Risk,2.6
+C0027,Sneha Singh,53,F,141000,13238,16,6,Electronics,Delhi,High Value,4.9
+C0185,Emily Gupta,31,F,48000,2688,11,44,Electronics,Pune,Loyal Regulars,3.9
+C0413,Sneha Kumar,26,F,31000,735,2,54,Clothing,Birmingham,New Customers,4.9
+C0153,Brandon Joshi,36,M,48000,4126,12,28,Clothing,Birmingham,Loyal Regulars,4.9
+C0482,Chelsea Verma,22,F,43000,334,1,47,Electronics,San Diego,New Customers,4.7
+C0247,Stephanie Sharma,48,F,62000,4709,12,36,Grocery,Chicago,Loyal Regulars,4.0
+C0130,Amanda Davis,46,F,50000,1715,7,15,Clothing,Delhi,Loyal Regulars,3.6
+C0423,Aditya Pillai,31,M,51000,206,1,35,Books,Leeds,New Customers,4.8
+C0408,Naveen Garcia,35,M,47000,752,2,46,Clothing,San Diego,New Customers,4.6
+C0282,Rachel White,42,F,50000,690,4,353,Clothing,Los Angeles,At Risk,3.2
+C0382,Dinesh Thomas,61,M,33000,1856,3,160,Home,Bangalore,At Risk,4.6
+C0022,Amber Singh,56,F,92000,5993,14,24,Travel,Bangalore,High Value,4.7
+C0460,Sarah Jones,29,F,49000,507,3,9,Books,Ahmedabad,New Customers,3.7
+C0323,Jessica White,68,F,34000,570,2,241,Home,San Diego,At Risk,3.5
+C0082,Karthik Singh,40,M,119000,14749,19,27,Luxury,Phoenix,High Value,4.9
+C0166,Crystal Moore,44,F,62000,4781,6,32,Grocery,Pune,Loyal Regulars,4.1
+C0450,Harish Nair,24,M,39000,721,2,56,Electronics,Houston,New Customers,3.8
+C0349,Rajesh White,45,M,60000,842,2,188,Grocery,Delhi,At Risk,2.6
+C0200,Ashley Menon,46,F,79000,3055,11,27,Grocery,Surat,Loyal Regulars,3.9
+C0243,Eric Patel,35,M,58000,4335,12,22,Grocery,Manchester,Loyal Regulars,4.9
+C0107,Dinesh White,29,M,68000,4499,7,10,Electronics,Houston,Loyal Regulars,4.0
+C0341,Pooja Singh,43,F,40000,920,2,299,Clothing,Leeds,At Risk,3.9
+C0267,Naveen Jackson,52,M,30000,1757,2,320,Clothing,Chennai,At Risk,3.6
+C0049,Rahul Patel,42,M,140000,6193,15,14,Luxury,Birmingham,High Value,4.4
+C0418,Daniel Robinson,35,M,37000,194,2,15,Clothing,New York,New Customers,4.5
+C0377,Pooja Reddy,66,F,31000,1110,3,323,Clothing,San Antonio,At Risk,3.8
+C0236,Swathi Robinson,48,F,48000,3646,5,9,Clothing,Chennai,Loyal Regulars,3.6
+C0102,Brian Gupta,35,M,74000,4112,9,34,Electronics,Phoenix,Loyal Regulars,4.5
+C0018,Dinesh Anderson,56,M,127000,12177,16,15,Electronics,Delhi,High Value,3.9
+C0378,Brittany Joshi,50,F,58000,1503,3,186,Grocery,Chicago,At Risk,4.9
+C0127,Manoj Martin,35,M,51000,2934,10,12,Electronics,Houston,Loyal Regulars,4.4
+C0227,Emily Krishnan,37,F,54000,4800,12,8,Clothing,Houston,Loyal Regulars,4.1
+C0395,Crystal Shah,20,F,49000,603,2,16,Electronics,Mumbai,New Customers,5.0
+C0198,Vanessa Miller,45,F,67000,4268,9,44,Electronics,Ahmedabad,Loyal Regulars,3.8
+C0128,Brandon Williams,28,M,56000,2619,9,26,Electronics,Hyderabad,Loyal Regulars,3.5
+C0366,Brandon Anderson,61,M,40000,1894,2,103,Clothing,Surat,At Risk,3.7
+C0394,Rachel Gupta,35,F,53000,727,1,1,Books,San Antonio,New Customers,4.9
+C0063,Sanjay Jones,38,M,83000,10111,17,22,Travel,Birmingham,High Value,4.1
+C0007,Amber Moore,40,F,127000,10820,11,22,Travel,Manchester,High Value,4.6
+C0196,Pranav Sharma,42,M,65000,3215,7,31,Clothing,San Antonio,Loyal Regulars,3.8
+C0419,Ashley Pillai,34,F,40000,674,3,1,Clothing,Phoenix,New Customers,4.5
+C0129,Kavitha Gupta,48,F,46000,1875,8,29,Electronics,Pune,Loyal Regulars,4.2
+C0099,Crystal Robinson,29,F,49000,2461,9,19,Clothing,Bangalore,Loyal Regulars,3.6
+C0093,Karthik Williams,59,M,133000,10568,20,17,Travel,Surat,High Value,4.7
+C0241,Rohit Jones,49,M,50000,4177,5,10,Electronics,San Diego,Loyal Regulars,4.1
+C0279,Suresh Wilson,57,M,38000,1722,2,255,Clothing,Dallas,At Risk,3.2
+C0037,Rekha Patel,44,F,126000,5653,13,7,Luxury,Bangalore,High Value,3.9
+C0201,Robert White,48,M,61000,4561,12,18,Grocery,Jaipur,Loyal Regulars,4.7
+C0398,Andrew Kumar,20,M,50000,718,3,41,Electronics,San Diego,New Customers,4.8
+C0137,Chris Anderson,44,M,50000,3121,9,26,Grocery,Pune,Loyal Regulars,4.0
+C0029,Tyler Nair,48,M,146000,10183,12,7,Luxury,Ahmedabad,High Value,4.6
+C0075,Andrew Brown,57,M,96000,13042,9,28,Electronics,Philadelphia,High Value,4.4
+C0385,Arjun Kumar,61,M,32000,726,4,166,Grocery,Delhi,At Risk,4.4
+C0432,Naveen Singh,35,M,39000,760,3,5,Electronics,Jaipur,New Customers,4.5
+C0042,Divya Menon,63,F,113000,7925,17,9,Electronics,Houston,High Value,3.7
+C0170,Karthik Smith,48,M,68000,2983,11,41,Grocery,Manchester,Loyal Regulars,4.4
+C0017,Deepak Martin,65,M,150000,7705,12,17,Luxury,Kolkata,High Value,4.1
+C0406,Nicole Brown,32,F,50000,236,1,27,Books,Leeds,New Customers,4.6
+C0357,Karthik Jones,62,M,46000,1326,2,358,Clothing,Kolkata,At Risk,2.6
+C0238,Crystal Sharma,28,F,79000,3759,11,5,Grocery,Jaipur,Loyal Regulars,4.3
+C0191,Pranav Garcia,40,M,77000,1664,5,7,Grocery,Philadelphia,Loyal Regulars,4.6
+C0256,John Davis,49,M,53000,1923,4,214,Home,Chicago,At Risk,3.4
+C0410,Suresh Rao,26,M,49000,264,2,44,Electronics,Mumbai,New Customers,3.7
+C0403,Ananya Menon,32,F,39000,774,3,33,Clothing,Chennai,New Customers,4.9
+C0160,Emily Thomas,33,F,50000,3644,10,9,Clothing,San Antonio,Loyal Regulars,4.3
+C0216,Sneha Harris,49,F,64000,4462,5,30,Electronics,Leeds,Loyal Regulars,4.7
+C0176,Jennifer Harris,45,F,53000,4006,6,9,Electronics,Birmingham,Loyal Regulars,4.1
+C0112,Megan Menon,32,F,47000,1652,9,36,Grocery,San Diego,Loyal Regulars,3.6
+C0253,Sanjay Jackson,36,M,71000,2727,12,9,Electronics,Ahmedabad,Loyal Regulars,3.9
+C0008,Brandon Shah,52,M,111000,7677,15,13,Travel,London,High Value,5.0
+C0471,Kevin Menon,26,M,27000,491,3,51,Clothing,Ahmedabad,New Customers,4.5
+C0047,Bhavana Jackson,60,F,121000,12618,15,15,Luxury,Philadelphia,High Value,3.8
+C0120,Mark Garcia,35,M,47000,4478,9,34,Clothing,Mumbai,Loyal Regulars,4.9
+C0005,Ananya Harris,52,F,95000,11201,9,18,Travel,San Jose,High Value,4.7
+C0373,Nicole Verma,50,F,50000,618,1,321,Home,Glasgow,At Risk,3.0
+C0225,Jessica Singh,45,F,56000,4064,11,40,Electronics,Los Angeles,Loyal Regulars,3.6
+C0367,Megan Anderson,52,F,53000,572,2,265,Clothing,Manchester,At Risk,4.3
+C0065,Jennifer Reddy,51,F,123000,5207,14,27,Travel,Los Angeles,High Value,3.7
+C0491,Naveen Sharma,22,M,48000,340,3,17,Books,Delhi,New Customers,4.6
+C0145,Jennifer Brown,40,F,71000,4672,10,43,Grocery,London,Loyal Regulars,4.7
+C0053,Vivek Martinez,50,M,110000,9499,15,3,Luxury,Jaipur,High Value,3.9
+C0096,Rachel Taylor,49,F,54000,3528,5,13,Clothing,New York,Loyal Regulars,4.9
+C0012,Sanjay Jackson,54,M,88000,11304,14,20,Travel,San Diego,High Value,4.3
+C0274,Megan Thompson,53,F,52000,1409,4,175,Grocery,Glasgow,At Risk,3.9
+C0026,Brittany Thompson,39,F,104000,9861,11,2,Luxury,Mumbai,High Value,4.6
+C0078,Eric Taylor,49,M,136000,9871,17,14,Travel,Mumbai,High Value,4.4
+C0010,Bhavana Thompson,47,F,138000,7340,12,5,Electronics,San Diego,High Value,4.6
+C0165,Michael Williams,31,M,68000,3289,11,33,Electronics,Pune,Loyal Regulars,4.0
+C0489,Lauren Reddy,20,F,30000,451,1,21,Electronics,Birmingham,New Customers,4.5
+C0252,Joshua Martinez,33,M,69000,2194,7,22,Electronics,Hyderabad,Loyal Regulars,3.9
+C0319,Emily Iyer,54,F,33000,786,1,96,Grocery,Ahmedabad,At Risk,4.6
+C0359,Asha Sharma,47,F,41000,1501,4,180,Home,Los Angeles,At Risk,4.0
+C0497,Jennifer Thomas,26,F,29000,410,1,1,Books,Hyderabad,New Customers,4.7
+C0232,Amanda Johnson,39,F,77000,3536,12,11,Clothing,New York,Loyal Regulars,4.2
+C0317,Ravi Shah,65,M,51000,1123,1,200,Home,Birmingham,At Risk,2.9
+C0234,Ashley Gupta,34,F,66000,2442,11,41,Grocery,London,Loyal Regulars,4.2
+C0327,Saranya Shah,43,F,37000,1845,2,226,Clothing,Leeds,At Risk,4.5
+C0057,Brian Krishnan,43,M,135000,12956,8,13,Travel,Chicago,High Value,4.5
+C0149,Aditya Miller,43,M,57000,2427,7,14,Grocery,Bangalore,Loyal Regulars,3.9
+C0070,Kevin Thompson,49,M,82000,6524,12,8,Travel,Surat,High Value,4.5
+C0094,Crystal Gupta,49,F,148000,12935,13,11,Luxury,Chicago,High Value,4.6
+C0036,Rajesh Reddy,65,M,99000,13938,8,27,Travel,Hyderabad,High Value,4.4
+C0437,Meena Verma,20,F,51000,387,1,58,Books,Leeds,New Customers,3.8
+C0097,Mark Iyer,44,M,74000,1562,7,31,Clothing,Delhi,Loyal Regulars,5.0
+C0212,Asha Brown,39,F,59000,2397,7,35,Grocery,San Jose,Loyal Regulars,4.2
+C0138,Jason Menon,44,M,77000,2294,10,27,Clothing,London,Loyal Regulars,4.9
+C0415,William Patel,31,M,33000,669,2,9,Clothing,Jaipur,New Customers,4.4
+C0273,Chelsea Singh,67,F,41000,519,4,159,Grocery,San Diego,At Risk,4.5
+C0381,Rajesh Thomas,54,M,42000,753,3,332,Clothing,Birmingham,At Risk,2.9
+C0333,Chris Thompson,60,M,40000,856,3,204,Clothing,Pune,At Risk,4.0
+C0146,Kavitha Miller,31,F,80000,4278,11,23,Electronics,Manchester,Loyal Regulars,4.6
+C0140,Naveen Thompson,42,M,73000,4289,10,45,Electronics,Delhi,Loyal Regulars,3.7
+C0351,Jessica Martinez,54,F,59000,525,4,147,Home,Dallas,At Risk,2.9
+C0356,Pranav White,46,M,59000,1333,4,354,Home,San Antonio,At Risk,4.6
+C0414,Vanessa Rao,24,F,34000,559,1,44,Clothing,Pune,New Customers,3.8
